@@ -1,0 +1,2 @@
+{"run_id":"r1","step_name":"rail_5v","step_path":"cold/rail_5v","measurement_name":"v_rail","measurement_outcome":"failed","uut_part_number":"p","station_hostname":"s"}
+{"run_id":"r1","step_name":"rail_5v","step_path":"warm/rail_5v","measurement_name":"v_rail","measurement_outcome":"failed","uut_part_number":"p","station_hostname":"s"}
